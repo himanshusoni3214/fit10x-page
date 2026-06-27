@@ -1,0 +1,6 @@
+{
+  "name": "Fit10X",
+  "description": "The AI Operating System for Personalized Nutrition. Connecting restaurants, grocery stores, wearables, and healthcare into one unified intelligence platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
